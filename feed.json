@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-30T16:42:29.556Z",
+ "updated": "2026-12-01T23:36:28.230Z",
  "items": [
   {
    "id": "https://www.siteinspire.com/website/13688-berry-ereader",
@@ -32,9 +32,15 @@
    "img": "https://r2.siteinspire.com/cdn-cgi/image/width=1600,height=1000,quality=80,format=auto,metadata=none,gravity=top,fit=crop,compress=true/VGLkUMotthU4.jpg",
    "tags": [
     "emne:Tech",
-    "emne:Books-&-Literature"
+    "emne:Books-&-Literature",
+    "brand:typo",
+    "brand:redak",
+    "layout:utrad",
+    "farve:jord",
+    "stemning:minimal",
+    "stemning:luksus"
    ],
-   "ai": false,
+   "ai": true,
    "date": "2026-11-19T09:27:33.000Z"
   },
   {
