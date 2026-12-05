@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-04T05:48:54.434Z",
+ "updated": "2026-12-05T14:06:22.281Z",
  "items": [
   {
    "id": "https://www.siteinspire.com/website/13688-berry-ereader",
@@ -352,9 +352,12 @@
     "brand:typo",
     "brand:farve",
     "emne:Dance-&-Theatre",
-    "emne:Nonprofit"
+    "emne:Nonprofit",
+    "layout:utrad",
+    "farve:neon",
+    "stemning:legende"
    ],
-   "ai": false,
+   "ai": true,
    "date": "2026-11-10T13:11:20.000Z"
   },
   {
