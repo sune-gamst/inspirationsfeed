@@ -1,6 +1,82 @@
 {
- "updated": "2026-12-08T16:24:46.740Z",
+ "updated": "2026-12-09T18:45:52.044Z",
  "items": [
+  {
+   "id": "https://www.siteinspire.com/website/13696-byob",
+   "title": "B.Y.O.B.",
+   "url": "https://www.siteinspire.com/website/13696-byob",
+   "credit": "Ivan",
+   "source": "Siteinspire",
+   "sq": "https://r2.siteinspire.com/cdn-cgi/image/width=1600,height=1600,quality=80,format=auto,metadata=none,gravity=top,fit=crop,compress=true/AW8bDD7Y_kju.jpg",
+   "img": "https://r2.siteinspire.com/cdn-cgi/image/width=1600,height=1000,quality=80,format=auto,metadata=none,gravity=top,fit=crop,compress=true/AW8bDD7Y_kju.jpg",
+   "tags": [
+    "brand:typo",
+    "stemning:minimal",
+    "farve:mono",
+    "emne:Books-&-Literature",
+    "emne:Mad-og-drikke",
+    "brand:redak"
+   ],
+   "ai": false,
+   "date": "2026-12-09T14:30:00.000Z"
+  },
+  {
+   "id": "https://www.siteinspire.com/website/13691-fellowship",
+   "title": "Fellowship",
+   "url": "https://www.siteinspire.com/website/13691-fellowship",
+   "credit": "Connor Hubeny",
+   "source": "Siteinspire",
+   "sq": "https://r2.siteinspire.com/cdn-cgi/image/width=1600,height=1600,quality=80,format=auto,metadata=none,gravity=top,fit=crop,compress=true/hUsoznTXfEsx.jpg",
+   "img": "https://r2.siteinspire.com/cdn-cgi/image/width=1600,height=1000,quality=80,format=auto,metadata=none,gravity=top,fit=crop,compress=true/hUsoznTXfEsx.jpg",
+   "tags": [
+    "layout:utrad",
+    "brand:motion",
+    "emne:Kunst",
+    "emne:Bureau",
+    "emne:Showcase",
+    "emne:Portfolio"
+   ],
+   "ai": false,
+   "date": "2026-12-09T13:15:00.000Z"
+  },
+  {
+   "id": "https://www.siteinspire.com/website/13689-hot-lunch",
+   "title": "Hot Lunch",
+   "url": "https://www.siteinspire.com/website/13689-hot-lunch",
+   "credit": "",
+   "source": "Siteinspire",
+   "sq": "https://r2.siteinspire.com/cdn-cgi/image/width=1600,height=1600,quality=80,format=auto,metadata=none,gravity=top,fit=crop,compress=true/UUDC28ot3axx.jpg",
+   "img": "https://r2.siteinspire.com/cdn-cgi/image/width=1600,height=1000,quality=80,format=auto,metadata=none,gravity=top,fit=crop,compress=true/UUDC28ot3axx.jpg",
+   "tags": [
+    "brand:typo",
+    "stemning:minimal",
+    "emne:Forbrug",
+    "emne:Produktdesign",
+    "emne:E-handel"
+   ],
+   "ai": false,
+   "date": "2026-12-09T12:04:00.000Z"
+  },
+  {
+   "id": "https://www.siteinspire.com/website/13690-offball-25",
+   "title": "OffBall 25",
+   "url": "https://www.siteinspire.com/website/13690-offball-25",
+   "credit": "Alright Studio",
+   "source": "Siteinspire",
+   "sq": "https://r2.siteinspire.com/cdn-cgi/image/width=1600,height=1600,quality=80,format=auto,metadata=none,gravity=top,fit=crop,compress=true/vPHX_r7DP8Am.jpg",
+   "img": "https://r2.siteinspire.com/cdn-cgi/image/width=1600,height=1000,quality=80,format=auto,metadata=none,gravity=top,fit=crop,compress=true/vPHX_r7DP8Am.jpg",
+   "tags": [
+    "brand:typo",
+    "brand:redak",
+    "layout:grid",
+    "emne:Mode",
+    "emne:Journalism",
+    "emne:News-&-Current-Affairs",
+    "emne:Newspaper"
+   ],
+   "ai": false,
+   "date": "2026-12-09T10:44:22.000Z"
+  },
   {
    "id": "https://www.siteinspire.com/website/13688-berry-ereader",
    "title": "Berry eReader",
@@ -1693,9 +1769,13 @@
     "emne:Design",
     "emne:Branding",
     "emne:Bureau",
-    "emne:Portfolio"
+    "emne:Portfolio",
+    "brand:typo",
+    "brand:redak",
+    "farve:varm",
+    "farve:neon"
    ],
-   "ai": false
+   "ai": true
   },
   {
    "id": "https://www.siteinspire.com/website/13574-emi-takahashi",
