@@ -1,6 +1,42 @@
 {
- "updated": "2026-12-10T20:42:00.830Z",
+ "updated": "2026-12-11T21:48:43.933Z",
  "items": [
+  {
+   "id": "https://www.siteinspire.com/website/13697-alma-cecilia-suarez",
+   "title": "Alma Cecilia Suarez",
+   "url": "https://www.siteinspire.com/website/13697-alma-cecilia-suarez",
+   "credit": "Roberta Donatini",
+   "source": "Siteinspire",
+   "sq": "https://r2.siteinspire.com/cdn-cgi/image/width=1600,height=1600,quality=80,format=auto,metadata=none,gravity=top,fit=crop,compress=true/0eB-ufLFd_Qa.jpg",
+   "img": "https://r2.siteinspire.com/cdn-cgi/image/width=1600,height=1000,quality=80,format=auto,metadata=none,gravity=top,fit=crop,compress=true/0eB-ufLFd_Qa.jpg",
+   "tags": [
+    "brand:typo",
+    "stemning:minimal",
+    "emne:Kunst",
+    "emne:Fotografi",
+    "emne:Showcase",
+    "emne:Portfolio"
+   ],
+   "ai": false,
+   "date": "2026-12-11T10:45:00.000Z"
+  },
+  {
+   "id": "https://www.siteinspire.com/website/13694-lost-memories",
+   "title": "Lost Memories",
+   "url": "https://www.siteinspire.com/website/13694-lost-memories",
+   "credit": "Guilherme H. Lucas",
+   "source": "Siteinspire",
+   "sq": "https://r2.siteinspire.com/cdn-cgi/image/width=1600,height=1600,quality=80,format=auto,metadata=none,gravity=top,fit=crop,compress=true/t16rOveRAUb8.jpg",
+   "img": "https://r2.siteinspire.com/cdn-cgi/image/width=1600,height=1000,quality=80,format=auto,metadata=none,gravity=top,fit=crop,compress=true/t16rOveRAUb8.jpg",
+   "tags": [
+    "emne:Retro-&-Vintage",
+    "emne:Historie",
+    "emne:Fotografi",
+    "emne:Showcase"
+   ],
+   "ai": false,
+   "date": "2026-12-11T09:30:00.000Z"
+  },
   {
    "id": "https://www.siteinspire.com/website/13698-mercati-culturali-pordenone",
    "title": "Mercati Culturali Pordenone",
@@ -50,9 +86,15 @@
     "branche:bolig",
     "emne:Education",
     "emne:Educational-Resource",
-    "emne:Schools,-Colleges-&-Universities"
+    "emne:Schools,-Colleges-&-Universities",
+    "brand:illu",
+    "layout:kort",
+    "farve:neon",
+    "farve:pastel",
+    "stemning:legende",
+    "stemning:raa"
    ],
-   "ai": false,
+   "ai": true,
    "date": "2026-12-10T12:00:00.000Z"
   },
   {
@@ -1349,9 +1391,13 @@
    "tags": [
     "brand:typo",
     "emne:Kultur",
-    "emne:Bureau"
+    "emne:Bureau",
+    "brand:illu",
+    "layout:utrad",
+    "farve:jord",
+    "stemning:legende"
    ],
-   "ai": false
+   "ai": true
   },
   {
    "id": "https://www.siteinspire.com/website/13634-felix-peault",
