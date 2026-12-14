@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-13T19:47:39.611Z",
+ "updated": "2026-12-14T22:07:39.880Z",
  "items": [
   {
    "id": "https://www.siteinspire.com/website/13697-alma-cecilia-suarez",
@@ -15,9 +15,12 @@
     "emne:Kunst",
     "emne:Fotografi",
     "emne:Showcase",
-    "emne:Portfolio"
+    "emne:Portfolio",
+    "brand:redak",
+    "layout:grid",
+    "farve:varm"
    ],
-   "ai": false,
+   "ai": true,
    "date": "2026-12-11T10:45:00.000Z"
   },
   {
