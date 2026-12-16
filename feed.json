@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-14T22:07:39.880Z",
+ "updated": "2026-12-16T00:58:43.327Z",
  "items": [
   {
    "id": "https://www.siteinspire.com/website/13697-alma-cecilia-suarez",
@@ -187,9 +187,12 @@
     "stemning:minimal",
     "emne:Forbrug",
     "emne:Produktdesign",
-    "emne:E-handel"
+    "emne:E-handel",
+    "brand:farve",
+    "layout:full",
+    "farve:varm"
    ],
-   "ai": false,
+   "ai": true,
    "date": "2026-12-09T12:04:00.000Z"
   },
   {
@@ -344,9 +347,14 @@
     "brand:typo",
     "emne:Kultur",
     "emne:Musik",
-    "emne:Conferences-&-Festivals"
+    "emne:Conferences-&-Festivals",
+    "brand:illu",
+    "layout:full",
+    "farve:kolig",
+    "stemning:legende",
+    "stemning:raa"
    ],
-   "ai": false,
+   "ai": true,
    "date": "2026-11-12T09:36:50.000Z"
   },
   {
