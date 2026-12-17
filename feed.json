@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-16T15:52:37.070Z",
+ "updated": "2026-12-17T11:31:35.120Z",
  "items": [
   {
    "id": "https://www.siteinspire.com/website/13697-alma-cecilia-suarez",
@@ -1188,9 +1188,15 @@
     "emne:Film",
     "emne:Portfolio",
     "emne:Bureau",
-    "emne:Underholdning"
+    "emne:Underholdning",
+    "brand:typo",
+    "layout:full",
+    "farve:dyb",
+    "farve:varm",
+    "stemning:legende",
+    "stemning:minimal"
    ],
-   "ai": false
+   "ai": true
   },
   {
    "id": "https://www.siteinspire.com/website/13645-viv-management",
@@ -1628,9 +1634,14 @@
     "layout:utrad",
     "emne:Design",
     "emne:Personlig",
-    "emne:Portfolio"
+    "emne:Portfolio",
+    "brand:typo",
+    "brand:motion",
+    "farve:dyb",
+    "farve:mono",
+    "stemning:raa"
    ],
-   "ai": false
+   "ai": true
   },
   {
    "id": "https://www.siteinspire.com/website/13623-maximilian-kaspar",
